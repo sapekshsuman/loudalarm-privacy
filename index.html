@@ -1,73 +1,128 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — LOUD ALARM</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      max-width: 700px;
-      margin: 40px auto;
-      padding: 0 20px;
-      color: #0F172A;
-      line-height: 1.7;
-    }
-    h1 { color: #3B82F6; font-size: 28px; }
-    h2 { font-size: 18px; margin-top: 32px; }
-    p, li { color: #334155; }
-    a { color: #3B82F6; }
-    footer { margin-top: 48px; color: #94A3B8; font-size: 13px; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - LOUD ALARM</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.7;
+            color: #1a1a2e;
+            background: #f8fafc;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+        h1 {
+            font-size: 1.75rem;
+            margin-bottom: 0.25rem;
+            color: #0f172a;
+        }
+        .subtitle {
+            color: #64748b;
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+        }
+        h2 {
+            font-size: 1.15rem;
+            margin-top: 1.75rem;
+            margin-bottom: 0.5rem;
+            color: #0f172a;
+        }
+        p, li {
+            font-size: 0.95rem;
+            color: #334155;
+            margin-bottom: 0.75rem;
+        }
+        ul {
+            padding-left: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+        li { margin-bottom: 0.35rem; }
+        a { color: #3b82f6; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .footer {
+            margin-top: 2.5rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid #e2e8f0;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+    </style>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p><strong>App Name:</strong> LOUD ALARM<br />
-     <strong>Last Updated:</strong> March 17, 2026</p>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">LOUD ALARM - For Deep Sleepers &middot; Last updated: March 30, 2026</p>
 
-  <h2>1. Overview</h2>
-  <p>LOUD ALARM ("the App") is a free alarm application for iOS and Android. We are committed to protecting your privacy. This policy explains what data we collect, how we use it, and your rights.</p>
+        <h2>1. Introduction</h2>
+        <p>LOUD ALARM ("we", "our", or "the app") is a free alarm clock application designed for deep and heavy sleepers. This privacy policy explains how we handle information when you use our app, available on Android (Google Play Store).</p>
 
-  <h2>2. Data We Collect</h2>
-  <p>We collect <strong>no personal data</strong>. Specifically:</p>
-  <ul>
-    <li>All alarm data (times, labels, settings) is stored <strong>locally on your device only</strong> using AsyncStorage. It never leaves your device.</li>
-    <li>We do not collect your name, email address, location, or any other personal information.</li>
-    <li>We do not have any account registration or login system.</li>
-    <li>We do not use any analytics SDKs (no Firebase Analytics, Mixpanel, etc.).</li>
-  </ul>
+        <h2>2. Information We Collect</h2>
+        <p>LOUD ALARM is designed with your privacy in mind. We do <strong>not</strong> collect any personal information such as your name, email address, phone number, or location.</p>
+        <p>The app does collect the following non-personal data through third-party services:</p>
+        <ul>
+            <li><strong>Device identifiers</strong> (advertising ID) &mdash; collected by Google AdMob to serve relevant advertisements.</li>
+            <li><strong>App usage analytics</strong> (app interactions, crash diagnostics) &mdash; collected by Firebase Analytics to help us understand how the app is used and improve its performance.</li>
+        </ul>
 
-  <h2>3. Advertising (Google AdMob)</h2>
-  <p>The App displays banner advertisements provided by <strong>Google AdMob</strong>. AdMob may collect certain data to serve personalized or non-personalized ads, including:</p>
-  <ul>
-    <li>Device identifiers (Advertising ID)</li>
-    <li>Coarse location (country/region, derived from IP address)</li>
-    <li>App usage data for ad targeting</li>
-  </ul>
-  <p>We request your consent before personalized ads are shown (in regions where required, such as the EU/EEA under GDPR). You can withdraw consent at any time in your device settings.</p>
-  <p>For more information on how Google uses data, see <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</p>
+        <h2>3. How Your Data Is Used</h2>
+        <p>The non-personal data collected is used exclusively for:</p>
+        <ul>
+            <li><strong>Advertising:</strong> Google AdMob uses device identifiers to display banner advertisements within the app. This helps keep the app free for all users.</li>
+            <li><strong>Analytics:</strong> Firebase Analytics collects anonymous usage data (such as which features are used most) and crash reports to help us diagnose bugs and improve the app experience.</li>
+        </ul>
 
-  <h2>4. Notifications</h2>
-  <p>The App requests permission to send local notifications to ring your alarms. These notifications are generated entirely on-device and are not sent to any server. We do not use push notification services.</p>
+        <h2>4. Data Storage</h2>
+        <p>All alarm data (alarm times, labels, sound preferences, and settings) is stored <strong>locally on your device</strong> using AsyncStorage. This data never leaves your device and is not transmitted to any server.</p>
 
-  <h2>5. Permissions Used</h2>
-  <ul>
-    <li><strong>Notifications:</strong> Required to ring alarms at the scheduled time.</li>
-    <li><strong>Background Audio:</strong> Required to play alarm sounds even when the app is in the background or the phone is silenced.</li>
-  </ul>
+        <h2>5. Third-Party Services</h2>
+        <p>The app uses the following third-party services that may collect data as described in their own privacy policies:</p>
+        <ul>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google AdMob</a> &mdash; for serving advertisements</li>
+            <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Analytics</a> &mdash; for usage analytics and crash reporting</li>
+        </ul>
 
-  <h2>6. Children's Privacy</h2>
-  <p>This App is rated 4+ and is suitable for all ages. We do not knowingly collect any information from children under 13.</p>
+        <h2>6. Data Sharing</h2>
+        <p>We do <strong>not</strong> sell, trade, or share your personal data with any third parties. The only data shared with third parties is the non-personal data collected by AdMob and Firebase as described above.</p>
 
-  <h2>7. Changes to This Policy</h2>
-  <p>We may update this policy from time to time. Changes will be reflected with an updated "Last Updated" date. Continued use of the App after changes constitutes your acceptance of the new policy.</p>
+        <h2>7. Notifications and Permissions</h2>
+        <p>The app requests permission to send local notifications to ring your alarms. These notifications are generated entirely on-device and are not sent to any server.</p>
+        <ul>
+            <li><strong>Notifications:</strong> Required to ring alarms at the scheduled time.</li>
+            <li><strong>Background Audio:</strong> Required to play alarm sounds even when the app is in the background or the phone is silenced.</li>
+        </ul>
 
-  <h2>8. Contact</h2>
-  <p>If you have any questions about this privacy policy, please contact us at:
-  <br /><a href="mailto:support@loudalarm.app">support@loudalarm.app</a></p>
+        <h2>8. Children's Privacy</h2>
+        <p>LOUD ALARM is not directed at children under 13. We do not knowingly collect personal information from children. The app does not contain ads targeted at children.</p>
 
-  <footer>
-    <p>© 2026 LOUD ALARM. All rights reserved.</p>
-  </footer>
+        <h2>9. Data Security</h2>
+        <p>All data transmitted by third-party services (AdMob, Firebase) is encrypted in transit using industry-standard protocols. Local alarm data on your device is protected by your device's own security measures.</p>
+
+        <h2>10. Your Choices</h2>
+        <ul>
+            <li>You can reset your advertising ID or opt out of personalised ads through your device settings (Settings &gt; Google &gt; Ads on Android).</li>
+            <li>You can delete all local app data by clearing the app's storage or uninstalling the app.</li>
+        </ul>
+
+        <h2>11. Changes to This Policy</h2>
+        <p>We may update this privacy policy from time to time. Any changes will be reflected on this page with an updated effective date. We encourage you to review this page periodically.</p>
+
+        <h2>12. Contact Us</h2>
+        <p>If you have any questions or concerns about this privacy policy, please contact us at:</p>
+        <p><a href="mailto:sapekshsuman@gmail.com">sapekshsuman@gmail.com</a></p>
+
+        <div class="footer">
+            <p>&copy; 2026 LOUD ALARM. All rights reserved.</p>
+        </div>
+    </div>
 </body>
 </html>
